@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-16",
+ "generated": "2026-11-29",
  "categories": [
   "업무매뉴얼",
   "민원·고장대응",
@@ -9,6 +9,17 @@
   "신입교육"
  ],
  "items": [
+  {
+   "title": "고소작업대 가위형 사용매뉴얼 1장 v2",
+   "category": "업무매뉴얼",
+   "sub": "",
+   "path": "pdfs/01_%EC%97%85%EB%AC%B4%EB%A7%A4%EB%89%B4%EC%96%BC/%EA%B3%A0%EC%86%8C%EC%9E%91%EC%97%85%EB%8C%80_%EA%B0%80%EC%9C%84%ED%98%95_%EC%82%AC%EC%9A%A9%EB%A7%A4%EB%89%B4%EC%96%BC_1%EC%9E%A5_v2.pdf",
+   "size": 416495,
+   "pages": 1,
+   "updated": "2026-11-27",
+   "thumb": "thumbs/43c51dde3b-416495-m.jpg",
+   "thumb_s": "thumbs/43c51dde3b-416495-s.jpg"
+  },
   {
    "title": "서울스퀘어 정복전 운영매뉴얼 전기팀용 261009",
    "category": "업무매뉴얼",
@@ -173,6 +184,17 @@
    "updated": "2026-10-08",
    "thumb": "thumbs/6bf021a9d9-117793-m.jpg",
    "thumb_s": "thumbs/6bf021a9d9-117793-s.jpg"
+  },
+  {
+   "title": "MEGA-NT ON인데 소등시 점검순서",
+   "category": "민원·고장대응",
+   "sub": "",
+   "path": "pdfs/02_%EB%AF%BC%EC%9B%90%C2%B7%EA%B3%A0%EC%9E%A5%EB%8C%80%EC%9D%91/MEGA-NT_ON%EC%9D%B8%EB%8D%B0_%EC%86%8C%EB%93%B1%EC%8B%9C_%EC%A0%90%EA%B2%80%EC%88%9C%EC%84%9C.pdf",
+   "size": 405969,
+   "pages": 1,
+   "updated": "2026-11-17",
+   "thumb": "thumbs/955692d917-405969-m.jpg",
+   "thumb_s": "thumbs/955692d917-405969-s.jpg"
   },
   {
    "title": "누전전등 찾기 가이드",
@@ -415,6 +437,28 @@
    "updated": "2026-11-03",
    "thumb": "thumbs/478ed56bc7-453404-m.jpg",
    "thumb_s": "thumbs/478ed56bc7-453404-s.jpg"
+  },
+  {
+   "title": "전산실 릴레이소손 원인해설",
+   "category": "전기이론·설비",
+   "sub": "",
+   "path": "pdfs/04_%EC%A0%84%EA%B8%B0%EC%9D%B4%EB%A1%A0%C2%B7%EC%84%A4%EB%B9%84/%EC%A0%84%EC%82%B0%EC%8B%A4_%EB%A6%B4%EB%A0%88%EC%9D%B4%EC%86%8C%EC%86%90_%EC%9B%90%EC%9D%B8%ED%95%B4%EC%84%A4.pdf",
+   "size": 542056,
+   "pages": 1,
+   "updated": "2026-11-27",
+   "thumb": "thumbs/7049aa7078-542056-m.jpg",
+   "thumb_s": "thumbs/7049aa7078-542056-s.jpg"
+  },
+  {
+   "title": "BBC전산실 릴레이소손 사건종합 1장",
+   "category": "현장사례·분석",
+   "sub": "",
+   "path": "pdfs/05_%ED%98%84%EC%9E%A5%EC%82%AC%EB%A1%80%C2%B7%EB%B6%84%EC%84%9D/BBC%EC%A0%84%EC%82%B0%EC%8B%A4_%EB%A6%B4%EB%A0%88%EC%9D%B4%EC%86%8C%EC%86%90_%EC%82%AC%EA%B1%B4%EC%A2%85%ED%95%A9_1%EC%9E%A5.pdf",
+   "size": 1130716,
+   "pages": 1,
+   "updated": "2026-11-30",
+   "thumb": "thumbs/2124c3ac4c-1130716-m.jpg",
+   "thumb_s": "thumbs/2124c3ac4c-1130716-s.jpg"
   },
   {
    "title": "데이터센터코리아2026 현장노트 v3",
