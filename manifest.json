@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-12-06",
  "categories": [
   "업무매뉴얼",
   "민원·고장대응",
@@ -360,6 +360,17 @@
    "updated": "2026-10-27",
    "thumb": "thumbs/cdb8560d76-487936-m.jpg",
    "thumb_s": "thumbs/cdb8560d76-487936-s.jpg"
+  },
+  {
+   "title": "seoul square power flow illustrated",
+   "category": "전기이론·설비",
+   "sub": "",
+   "path": "pdfs/04_%EC%A0%84%EA%B8%B0%EC%9D%B4%EB%A1%A0%C2%B7%EC%84%A4%EB%B9%84/seoul_square_power_flow_illustrated.pdf",
+   "size": 711714,
+   "pages": 1,
+   "updated": "2026-12-05",
+   "thumb": "thumbs/13e7fde67b-711714-m.jpg",
+   "thumb_s": "thumbs/13e7fde67b-711714-s.jpg"
   },
   {
    "title": "Y-Δ 기동 자석에서 기동반까지",
