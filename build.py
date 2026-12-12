@@ -56,7 +56,8 @@ def natural_key(text: str):
 
 
 def clean_title(stem: str) -> str:
-    title = re.sub(r"^\s*\d+\s*[_\-.)]\s*", "", stem)  # 앞 번호 제거
+    # 앞 번호 제거. 단, "22.9kV"·"3.3V"처럼 점(.) 뒤에 숫자가 이어지는 소수점 표기는 번호로 보지 않는다.
+    title = re.sub(r"^\s*\d+\s*(?:[_\-)]|\.(?!\d))\s*", "", stem)
     title = re.sub(r"[_]+", " ", title).strip()
     return title or stem
 
