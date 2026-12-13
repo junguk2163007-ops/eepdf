@@ -1,12 +1,13 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-13",
  "categories": [
   "업무매뉴얼",
   "민원·고장대응",
   "측정·점검",
   "전기이론·설비",
   "현장사례·분석",
-  "신입교육"
+  "신입교육",
+  "미분류"
  ],
  "items": [
   {
@@ -19,6 +20,17 @@
    "updated": "2026-11-27",
    "thumb": "thumbs/43c51dde3b-416495-m.jpg",
    "thumb_s": "thumbs/43c51dde3b-416495-s.jpg"
+  },
+  {
+   "title": "비상발전기 무부하 시운전",
+   "category": "업무매뉴얼",
+   "sub": "",
+   "path": "pdfs/01_%EC%97%85%EB%AC%B4%EB%A7%A4%EB%89%B4%EC%96%BC/%EB%B9%84%EC%83%81%EB%B0%9C%EC%A0%84%EA%B8%B0_%EB%AC%B4%EB%B6%80%ED%95%98_%EC%8B%9C%EC%9A%B4%EC%A0%84.pdf",
+   "size": 388064,
+   "pages": 1,
+   "updated": "2026-12-11",
+   "thumb": "thumbs/7f6c625226-388064-m.jpg",
+   "thumb_s": "thumbs/7f6c625226-388064-s.jpg"
   },
   {
    "title": "서울스퀘어 정복전 운영매뉴얼 전기팀용 261009",
@@ -219,6 +231,17 @@
    "thumb_s": "thumbs/4c8e86d35a-131536-s.jpg"
   },
   {
+   "title": "메가는 정상인데 차단기가 떨어졌을 때",
+   "category": "민원·고장대응",
+   "sub": "",
+   "path": "pdfs/02_%EB%AF%BC%EC%9B%90%C2%B7%EA%B3%A0%EC%9E%A5%EB%8C%80%EC%9D%91/%EB%A9%94%EA%B0%80%EB%8A%94_%EC%A0%95%EC%83%81%EC%9D%B8%EB%8D%B0_%EC%B0%A8%EB%8B%A8%EA%B8%B0%EA%B0%80_%EB%96%A8%EC%96%B4%EC%A1%8C%EC%9D%84_%EB%95%8C.pdf",
+   "size": 393479,
+   "pages": 1,
+   "updated": "2026-12-11",
+   "thumb": "thumbs/81d1a3954a-393479-m.jpg",
+   "thumb_s": "thumbs/81d1a3954a-393479-s.jpg"
+  },
+  {
    "title": "민원대처 알고리즘 v3",
    "category": "민원·고장대응",
    "sub": "",
@@ -252,6 +275,17 @@
    "thumb_s": "thumbs/e21bc39a55-689762-s.jpg"
   },
   {
+   "title": "승강기 에러메시지별 정리",
+   "category": "민원·고장대응",
+   "sub": "",
+   "path": "pdfs/02_%EB%AF%BC%EC%9B%90%C2%B7%EA%B3%A0%EC%9E%A5%EB%8C%80%EC%9D%91/%EC%8A%B9%EA%B0%95%EA%B8%B0%20%EC%97%90%EB%9F%AC%EB%A9%94%EC%8B%9C%EC%A7%80%EB%B3%84%20%EC%A0%95%EB%A6%AC.pdf",
+   "size": 1006089,
+   "pages": 9,
+   "updated": "2026-12-11",
+   "thumb": "thumbs/b86bafa2f2-1006089-m.jpg",
+   "thumb_s": "thumbs/b86bafa2f2-1006089-s.jpg"
+  },
+  {
    "title": "전기팀 매뉴얼9 조명 소등 미점등 민원 5단계",
    "category": "민원·고장대응",
    "sub": "",
@@ -274,6 +308,28 @@
    "thumb_s": "thumbs/a574d09c11-383232-s.jpg"
   },
   {
+   "title": "전열이 트립되었을때 누전과 지락 과부하",
+   "category": "민원·고장대응",
+   "sub": "",
+   "path": "pdfs/02_%EB%AF%BC%EC%9B%90%C2%B7%EA%B3%A0%EC%9E%A5%EB%8C%80%EC%9D%91/%EC%A0%84%EC%97%B4%EC%9D%B4_%ED%8A%B8%EB%A6%BD%EB%90%98%EC%97%88%EC%9D%84%EB%95%8C_%EB%88%84%EC%A0%84%EA%B3%BC_%EC%A7%80%EB%9D%BD_%EA%B3%BC%EB%B6%80%ED%95%98.pdf",
+   "size": 398379,
+   "pages": 1,
+   "updated": "2026-12-11",
+   "thumb": "thumbs/8e9b3fe6f2-398379-m.jpg",
+   "thumb_s": "thumbs/8e9b3fe6f2-398379-s.jpg"
+  },
+  {
+   "title": "콘센트가 안될때 전원쪽으로 거슬러 올라가는법",
+   "category": "민원·고장대응",
+   "sub": "",
+   "path": "pdfs/02_%EB%AF%BC%EC%9B%90%C2%B7%EA%B3%A0%EC%9E%A5%EB%8C%80%EC%9D%91/%EC%BD%98%EC%84%BC%ED%8A%B8%EA%B0%80_%EC%95%88%EB%90%A0%EB%95%8C_%EC%A0%84%EC%9B%90%EC%AA%BD%EC%9C%BC%EB%A1%9C_%EA%B1%B0%EC%8A%AC%EB%9F%AC_%EC%98%AC%EB%9D%BC%EA%B0%80%EB%8A%94%EB%B2%95.pdf",
+   "size": 518174,
+   "pages": 2,
+   "updated": "2026-12-11",
+   "thumb": "thumbs/0372c3121a-518174-m.jpg",
+   "thumb_s": "thumbs/0372c3121a-518174-s.jpg"
+  },
+  {
    "title": "하부LED SMPS교체방법",
    "category": "민원·고장대응",
    "sub": "",
@@ -294,6 +350,17 @@
    "updated": "2026-10-27",
    "thumb": "thumbs/bea131cfc5-261309-m.jpg",
    "thumb_s": "thumbs/bea131cfc5-261309-s.jpg"
+  },
+  {
+   "title": "3상 전류 불평형 읽는 법",
+   "category": "측정·점검",
+   "sub": "",
+   "path": "pdfs/03_%EC%B8%A1%EC%A0%95%C2%B7%EC%A0%90%EA%B2%80/3%EC%83%81_%EC%A0%84%EB%A5%98_%EB%B6%88%ED%8F%89%ED%98%95_%EC%9D%BD%EB%8A%94_%EB%B2%95.pdf",
+   "size": 388177,
+   "pages": 1,
+   "updated": "2026-12-11",
+   "thumb": "thumbs/165d656269-388177-m.jpg",
+   "thumb_s": "thumbs/165d656269-388177-s.jpg"
   },
   {
    "title": "MS6818 케이블로케이터 쉬운매뉴얼 v2",
@@ -349,6 +416,17 @@
    "updated": "2026-10-19",
    "thumb": "thumbs/6c6c7382a9-74775-m.jpg",
    "thumb_s": "thumbs/6c6c7382a9-74775-s.jpg"
+  },
+  {
+   "title": "태양광 발전설비 점검",
+   "category": "측정·점검",
+   "sub": "",
+   "path": "pdfs/03_%EC%B8%A1%EC%A0%95%C2%B7%EC%A0%90%EA%B2%80/%ED%83%9C%EC%96%91%EA%B4%91_%EB%B0%9C%EC%A0%84%EC%84%A4%EB%B9%84_%EC%A0%90%EA%B2%80.pdf",
+   "size": 450029,
+   "pages": 1,
+   "updated": "2026-12-11",
+   "thumb": "thumbs/071c69ec97-450029-m.jpg",
+   "thumb_s": "thumbs/071c69ec97-450029-s.jpg"
   },
   {
    "title": "프라마톰코리아 LCP릴레이 점검가이드",
@@ -547,6 +625,28 @@
    "updated": "2026-10-31",
    "thumb": "thumbs/f6db6bdaa8-1794833-m.jpg",
    "thumb_s": "thumbs/f6db6bdaa8-1794833-s.jpg"
+  },
+  {
+   "title": "3F 여자사우나 판넬 미동작 사례 261212",
+   "category": "미분류",
+   "sub": "",
+   "path": "pdfs/%EB%AF%B8%EB%B6%84%EB%A5%98/3F_%E1%84%8B%E1%85%A7%E1%84%8C%E1%85%A1%E1%84%89%E1%85%A1%E1%84%8B%E1%85%AE%E1%84%82%E1%85%A1_%E1%84%91%E1%85%A1%E1%86%AB%E1%84%82%E1%85%A6%E1%86%AF_%E1%84%86%E1%85%B5%E1%84%83%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%A1%E1%86%A8_%E1%84%89%E1%85%A1%E1%84%85%E1%85%A8_261212.pdf",
+   "size": 772689,
+   "pages": 2,
+   "updated": "2026-12-12",
+   "thumb": "thumbs/f733727413-772689-m.jpg",
+   "thumb_s": "thumbs/f733727413-772689-s.jpg"
+  },
+  {
+   "title": "22.9kV에서 콘센트까지 한장 정리",
+   "category": "미분류",
+   "sub": "",
+   "path": "pdfs/%EB%AF%B8%EB%B6%84%EB%A5%98/22.9kV%E1%84%8B%E1%85%A6%E1%84%89%E1%85%A5%20%E1%84%8F%E1%85%A9%E1%86%AB%E1%84%89%E1%85%A6%E1%86%AB%E1%84%90%E1%85%B3%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5%20%E1%84%92%E1%85%A1%E1%86%AB%E1%84%8C%E1%85%A1%E1%86%BC%20%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%85%E1%85%B5.pdf",
+   "size": 305319,
+   "pages": 1,
+   "updated": "2026-12-12",
+   "thumb": "thumbs/8f6f3cdd57-305319-m.jpg",
+   "thumb_s": "thumbs/8f6f3cdd57-305319-s.jpg"
   }
  ]
 }
