@@ -62,7 +62,7 @@ Bundled PDF.js under `lib/` is licensed under **Apache-2.0**; see `lib/PDFJS-LIC
 
 ## 한국어 안내
 
-전기기사 매뉴얼 PDF 자료실 — 링크만 있으면 누구나 휴대폰으로 PDF 목록을 보고 바로 열람하는 사이트입니다.
+전기기사 ⚡ 매뉴얼 PDF 자료실 — 링크만 있으면 누구나 휴대폰으로 PDF 목록을 보고 바로 열람하는 사이트입니다.
 
 ### PDF 추가하는 법 (컴퓨터 설치 없이 웹에서만)
 

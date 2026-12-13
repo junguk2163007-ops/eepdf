@@ -506,3 +506,17 @@ details.sub .grid { padding: 10px; background: var(--surface); border: 1px solid
 }
 .theme-btn:active { background: rgba(4, 11, 25, 0.75); }
 .theme-btn svg { display: block; }
+
+/* ================= 제목 가운데 번개 ================= */
+.h1-bolt {
+  display: inline-block; width: 0.58em; height: 0.82em;
+  margin: 0 0.2em; vertical-align: -0.05em;
+  color: var(--accent);
+  filter: drop-shadow(0 0 8px rgba(233, 161, 40, 0.65));
+  animation: bolt-glow 3.4s ease-in-out infinite;
+}
+@keyframes bolt-glow {
+  0%, 100% { filter: drop-shadow(0 0 5px rgba(233, 161, 40, 0.45)); }
+  50% { filter: drop-shadow(0 0 13px rgba(255, 196, 70, 0.95)); }
+}
+@media (prefers-reduced-motion: reduce) { .h1-bolt { animation: none; } }
