@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-22",
  "categories": [
   "업무매뉴얼",
   "민원·고장대응",
@@ -318,6 +318,17 @@
    "thumb_s": "thumbs/8e9b3fe6f2-398379-s.jpg"
   },
   {
+   "title": "조명제어가 안 먹힐 때 - 원리와 원인 판별",
+   "category": "민원·고장대응",
+   "sub": "",
+   "path": "pdfs/02_%EB%AF%BC%EC%9B%90%C2%B7%EA%B3%A0%EC%9E%A5%EB%8C%80%EC%9D%91/%EC%A1%B0%EB%AA%85%EC%A0%9C%EC%96%B4%EA%B0%80%20%EC%95%88%20%EB%A8%B9%ED%9E%90%20%EB%95%8C%20-%20%EC%9B%90%EB%A6%AC%EC%99%80%20%EC%9B%90%EC%9D%B8%20%ED%8C%90%EB%B3%84.pdf",
+   "size": 317953,
+   "pages": 1,
+   "updated": "2026-12-22",
+   "thumb": "thumbs/961ad47a21-317953-m.jpg",
+   "thumb_s": "thumbs/961ad47a21-317953-s.jpg"
+  },
+  {
    "title": "콘센트가 안될때 전원쪽으로 거슬러 올라가는법",
    "category": "민원·고장대응",
    "sub": "",
@@ -406,6 +417,17 @@
    "thumb_s": "thumbs/f98ef94827-363498-s.jpg"
   },
   {
+   "title": "수변전 점검 교육자료 용어해설 포함",
+   "category": "측정·점검",
+   "sub": "",
+   "path": "pdfs/03_%EC%B8%A1%EC%A0%95%C2%B7%EC%A0%90%EA%B2%80/%E1%84%89%E1%85%AE%E1%84%87%E1%85%A7%E1%86%AB%E1%84%8C%E1%85%A5%E1%86%AB%20%E1%84%8C%E1%85%A5%E1%86%B7%E1%84%80%E1%85%A5%E1%86%B7%20%E1%84%80%E1%85%AD%E1%84%8B%E1%85%B2%E1%86%A8%E1%84%8C%E1%85%A1%E1%84%85%E1%85%AD%20%E1%84%8B%E1%85%AD%E1%86%BC%E1%84%8B%E1%85%A5%E1%84%92%E1%85%A2%E1%84%89%E1%85%A5%E1%86%AF%20%E1%84%91%E1%85%A9%E1%84%92%E1%85%A1%E1%86%B7.pdf",
+   "size": 1166659,
+   "pages": 2,
+   "updated": "2026-12-20",
+   "thumb": "thumbs/03f460a950-1166659-m.jpg",
+   "thumb_s": "thumbs/03f460a950-1166659-s.jpg"
+  },
+  {
    "title": "전기팀 장비4종 가이드",
    "category": "측정·점검",
    "sub": "",
@@ -459,6 +481,17 @@
    "updated": "2026-12-05",
    "thumb": "thumbs/13e7fde67b-711714-m.jpg",
    "thumb_s": "thumbs/13e7fde67b-711714-s.jpg"
+  },
+  {
+   "title": "VCB의 뒤끝 SA가 삼킨다",
+   "category": "전기이론·설비",
+   "sub": "",
+   "path": "pdfs/04_%EC%A0%84%EA%B8%B0%EC%9D%B4%EB%A1%A0%C2%B7%EC%84%A4%EB%B9%84/VCB%EC%9D%98%20%EB%92%A4%EB%81%9D%20SA%EA%B0%80%20%EC%82%BC%ED%82%A8%EB%8B%A4.pdf",
+   "size": 725763,
+   "pages": 1,
+   "updated": "2026-12-18",
+   "thumb": "thumbs/004772610a-725763-m.jpg",
+   "thumb_s": "thumbs/004772610a-725763-s.jpg"
   },
   {
    "title": "Y-Δ 기동 자석에서 기동반까지",
@@ -549,6 +582,28 @@
    "thumb_s": "thumbs/7049aa7078-542056-s.jpg"
   },
   {
+   "title": "전열도면 보는법 12F 및 4-23F 주석해설",
+   "category": "전기이론·설비",
+   "sub": "",
+   "path": "pdfs/04_%EC%A0%84%EA%B8%B0%EC%9D%B4%EB%A1%A0%C2%B7%EC%84%A4%EB%B9%84/%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%8B%E1%85%A7%E1%86%AF%E1%84%83%E1%85%A9%E1%84%86%E1%85%A7%E1%86%AB%20%E1%84%87%E1%85%A9%E1%84%82%E1%85%B3%E1%86%AB%E1%84%87%E1%85%A5%E1%86%B8%2012F%20%E1%84%86%E1%85%B5%E1%86%BE%204-23F%20%E1%84%8C%E1%85%AE%E1%84%89%E1%85%A5%E1%86%A8%E1%84%92%E1%85%A2%E1%84%89%E1%85%A5%E1%86%AF.pdf",
+   "size": 3508693,
+   "pages": 5,
+   "updated": "2026-12-20",
+   "thumb": "thumbs/cf86d0581d-3508693-m.jpg",
+   "thumb_s": "thumbs/cf86d0581d-3508693-s.jpg"
+  },
+  {
+   "title": "환기원리 대류와 벤츄리 수변전실 오피스빌딩",
+   "category": "전기이론·설비",
+   "sub": "",
+   "path": "pdfs/04_%EC%A0%84%EA%B8%B0%EC%9D%B4%EB%A1%A0%C2%B7%EC%84%A4%EB%B9%84/%E1%84%92%E1%85%AA%E1%86%AB%E1%84%80%E1%85%B5%E1%84%8B%E1%85%AF%E1%86%AB%E1%84%85%E1%85%B5_%E1%84%83%E1%85%A2%E1%84%85%E1%85%B2%E1%84%8B%E1%85%AA_%E1%84%87%E1%85%A6%E1%86%AB%E1%84%8E%E1%85%B2%E1%84%85%E1%85%B5_%E1%84%89%E1%85%AE%E1%84%87%E1%85%A7%E1%86%AB%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%B5%E1%86%AF_%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%B3%E1%84%87%E1%85%B5%E1%86%AF%E1%84%83%E1%85%B5%E1%86%BC.pdf",
+   "size": 830178,
+   "pages": 1,
+   "updated": "2026-12-17",
+   "thumb": "thumbs/d8aaa326be-830178-m.jpg",
+   "thumb_s": "thumbs/d8aaa326be-830178-s.jpg"
+  },
+  {
    "title": "3F 여자사우나 판넬 미동작 사례 261212",
    "category": "현장사례·분석",
    "sub": "",
@@ -569,6 +624,28 @@
    "updated": "2026-11-30",
    "thumb": "thumbs/2124c3ac4c-1130716-m.jpg",
    "thumb_s": "thumbs/2124c3ac4c-1130716-s.jpg"
+  },
+  {
+   "title": "LED평판등 시험설치 검토 261217",
+   "category": "현장사례·분석",
+   "sub": "",
+   "path": "pdfs/05_%ED%98%84%EC%9E%A5%EC%82%AC%EB%A1%80%C2%B7%EB%B6%84%EC%84%9D/LED%ED%8F%89%ED%8C%90%EB%93%B1%20%EC%8B%9C%ED%97%98%EC%84%A4%EC%B9%98%20%EA%B2%80%ED%86%A0%20261217.pdf",
+   "size": 353061,
+   "pages": 1,
+   "updated": "2026-12-18",
+   "thumb": "thumbs/ea2e1c23ff-353061-m.jpg",
+   "thumb_s": "thumbs/ea2e1c23ff-353061-s.jpg"
+  },
+  {
+   "title": "PC파워 지락 사고 교육자료",
+   "category": "현장사례·분석",
+   "sub": "",
+   "path": "pdfs/05_%ED%98%84%EC%9E%A5%EC%82%AC%EB%A1%80%C2%B7%EB%B6%84%EC%84%9D/PC%E1%84%91%E1%85%A1%E1%84%8B%E1%85%AF%20%E1%84%8C%E1%85%B5%E1%84%85%E1%85%A1%E1%86%A8%20%E1%84%89%E1%85%A1%E1%84%80%E1%85%A9%20%E1%84%80%E1%85%AD%E1%84%8B%E1%85%B2%E1%86%A8%E1%84%8C%E1%85%A1%E1%84%85%E1%85%AD.pdf",
+   "size": 74420,
+   "pages": 1,
+   "updated": "2026-12-20",
+   "thumb": "thumbs/3e78438b22-74420-m.jpg",
+   "thumb_s": "thumbs/3e78438b22-74420-s.jpg"
   },
   {
    "title": "데이터센터코리아2026 현장노트 v3",
